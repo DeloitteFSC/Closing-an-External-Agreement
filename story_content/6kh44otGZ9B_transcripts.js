@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":488,"text":"An agreement closeout is initiated when all"},{"start":3017,"text":"work associated with the External Agreement is complete."},{"start":6631,"text":"Additionally, the following criteria must be met:"},{"start":9872,"text":"The seller and buyer agree with the notification of completion, and,"},{"start":13759,"text":"If there is a dispute, it must be resolved with the seller before moving forward."},{"start":18680,"text":"Also, there should be no additional payments owed, and,"},{"start":21777,"text":"There should be no unused advances or remaining balances."},{"start":25906,"text":"To complete the agreement closeout, we must “zero” out the agreement spending."},{"start":30128,"text":"Let’s take a look at how to do that now."}]}]};
+    window.globalLoadJsAsset('story_content/6kh44otGZ9B_transcripts.js', JSON.stringify(data));
+})();
